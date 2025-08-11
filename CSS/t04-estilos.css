@@ -1,0 +1,211 @@
+.navbar {
+  background-color: #f0f0f0; /* Color de fondo gris claro */
+  color: #333; /* Color del texto */
+}
+
+/* Opciones adicionales para personalizar */
+.navbar-brand { /* Para el logo o nombre de la marca */
+  color: #007bff; /* Color azul */
+}
+
+.navbar-nav .nav-link { /* Para los enlaces */
+  color: #555; /* Color gris oscuro */
+}
+#zona-encabezado {+
+  width: 85%;
+  background-color: #639a67;
+  font-family: 'CherryBombOne-Regular';
+  
+  font-size: 12pt;
+  color: #634258;
+}
+#zona-imagenes {
+  width: 85%;
+  background-color: #639a67;
+  text-align: center;
+  img {
+    width: 30%;
+  }
+}
+#zona-cuerpo {
+  width: 85%;
+  color: #205d67;
+  background-color: #d9bf77;
+  .texto-cuerpo {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12pt;
+    color: #9ad1aa;
+  }
+}
+#zona-final {
+  width: 85%;
+  color:  #205d67;
+  background-color: #d9bf77;
+  font-size: 12pt;
+  .texto-final {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt;
+    font-weight: bold;
+    color:
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
